@@ -2,6 +2,12 @@
 
 Projeto de testes automatizados E2E utilizando Cypress com suporte a BDD (Cucumber).
 
+## Aplicacao de Teste
+
+Este projeto foi desenvolvido para ser executado em conjunto com o [QA Demo App](https://github.com/LucaPr91/qa-demo-app), uma aplicacao de demonstracao que simula cenarios de e-commerce e gerenciamento de usuarios.
+
+> **Nota:** Certifique-se de que o QA Demo App esteja rodando em `http://localhost:3000` antes de executar os testes.
+
 ## Estrutura do Projeto
 
 ```
